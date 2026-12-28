@@ -1,0 +1,14 @@
+[package]
+name = "logpeek"
+version = "0.1.0"
+edition = "2024"
+description = "Visor ultrarrápido de archivos de configuración y logs gigantes"
+license = "MIT"
+
+[dependencies]
+# Crates previstos: eframe / egui, memmap2, encoding_rs, memchr, notify, syntect
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
