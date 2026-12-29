@@ -2,7 +2,11 @@
 
 Visor local de solo lectura para logs grandes y archivos de configuración en Windows. Admite varias pestañas, arrastrar y soltar y rutas desde la línea de comandos. Funciona sin telemetría ni conexiones de red propias.
 
+> **Estado del proyecto:** actualmente en pausa en `v0.1.0`.
+
 ## Inicio rápido
+
+> **Nota sobre Windows SmartScreen:** los ejecutables de *Releases* no incluyen firma digital comercial, por lo que Windows puede mostrar una advertencia al abrirlos por primera vez (*Más información → Ejecutar de todas formas*). El código fuente completo está disponible en este repositorio si prefieres compilarlo tú mismo.
 
 Desde la raíz del repositorio, con Rust 1.100.1, Visual Studio 2022 Build Tools y el SDK de Windows disponibles en la terminal de desarrollo x64, ejecuta lo siguiente en PowerShell.
 
@@ -54,3 +58,10 @@ cargo build --release
 ```
 
 Para ver el tiempo de indexación de 100 000 líneas ejecuta `cargo test hundred_thousand_exact_offsets -- --nocapture`. Los archivos de prueba se generan bajo `target\`.
+
+## Otras herramientas de la suite
+
+- [`fastview`](https://github.com/Csar-17/fastview) — visor de imágenes ligero (`glow`).
+- [`fastshot`](https://github.com/Csar-17/fastshot) — capturas nativas Win32 con *Pin to screen*.
+- [`cleanboot`](https://github.com/Csar-17/cleanboot) — gestor reversible de inicio, tareas y servicios.
+- [`linkpull`](https://github.com/Csar-17/linkpull) — descargador de vídeo/audio sobre `yt-dlp` y `ffmpeg`.
