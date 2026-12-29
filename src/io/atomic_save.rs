@@ -1,1 +1,1 @@
-//! Guardado atómico mediante archivo temporal y reemplazo seguro para editar configuraciones sin corrupción.
+//! Reservado para una futura edición atómica. La versión 0.1 no abre archivos para escritura.

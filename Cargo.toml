@@ -6,9 +6,18 @@ description = "Visor ultrarrápido de archivos de configuración y logs gigantes
 license = "MIT"
 
 [dependencies]
-# Crates previstos: eframe / egui, memmap2, encoding_rs, memchr, notify, syntect
+arboard = "3.7.0"
+eframe = { version = "0.38.1", default-features = false, features = ["default_fonts", "system_fonts", "clipboard", "wgpu"] }
+encoding_rs = "0.8.44"
+memchr = "2.8.4"
+memmap2 = "0.9.12"
+regex = "1.13.2"
+rfd = "0.18.0"
 
 [profile.release]
 lto = true
 codegen-units = 1
 strip = true
+
+[target."cfg(windows)".build-dependencies]
+winresource = { version = "0.1.34", default-features = false }
